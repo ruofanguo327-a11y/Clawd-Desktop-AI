@@ -1,0 +1,19 @@
+<!DOCTYPE html><html lang="zh-CN"><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'">
+<title>AI 对话 · Qwen 3.5 Fast</title>
+<style>
+*{box-sizing:border-box}body{margin:0;height:100vh;display:flex;flex-direction:column;background:#faf9f6;color:#292722;font:14px/1.65 "Microsoft YaHei UI",sans-serif}
+header,footer,.bar{display:flex;align-items:center;justify-content:space-between}
+header{padding:15px 19px;border-bottom:1px solid #eae6de}strong{font-size:16px}small{color:#807c74;font-size:12px}
+button,textarea{font:inherit;color:inherit}button{cursor:pointer;border:none;background:transparent;border-radius:9px;padding:6px 10px}button:hover{background:#ece9e2}button:disabled{opacity:.52;cursor:default}
+main{flex:1;overflow:auto;padding:18px;scrollbar-width:thin}
+#welcome{height:100%;display:grid;place-content:center;text-align:center}svg{margin:auto;width:62px;color:#cc6948}h2{font-size:21px;margin:12px 0 3px}
+article{white-space:pre-wrap;overflow-wrap:anywhere;margin-bottom:18px}.me{width:fit-content;max-width:88%;margin-left:auto;background:#f6e5da;padding:9px 14px;border-radius:15px 15px 3px 15px}
+.bar{color:#ac5133;font-size:12px;font-weight:600;margin-bottom:4px}.bar button{font-weight:400;color:#766e66;padding:3px 7px}
+form{margin:0 15px 14px;background:white;border:1px solid #ddd7cd;border-radius:17px;padding:11px 12px;box-shadow:0 3px 10px #39270f09}
+form:focus-within{border-color:#d49479}textarea{border:0;outline:none;resize:none;width:100%;height:55px;background:none}#send{background:#b65030;color:white;padding:6px 18px}#send:hover{background:#963f25}
+</style>
+<header><div><strong>Qwen 3.5 Fast</strong>　<small id="ctx" title="上下文包含系统提示、历史消息和当前问题">本地 · 32K 上下文</small></div><button id="clear">＋ 新对话</button></header>
+<main><div id="welcome"><svg viewBox="0 0 32 24" fill="currentColor"><path d="M4 3h24v6h4v7h-4v3h-2v4h-3v-4h-3v4h-2v-4h-4v4h-2v-4H9v4H6v-4H4v-3H0V9h4Z"/><path fill="#302823" d="M9 8h2v5H9zM21 8h2v5h-2z"/></svg><h2>今天想聊点什么？</h2><small>对话只在本机处理，关闭窗口后清空。</small></div></main>
+<form><textarea  autofocus placeholder="输入消息…" aria-label="消息"></textarea><footer><small id="hint">Enter 发送 · Shift + Enter 换行</small><button id="send" disabled>发送</button></footer></form>
+<script src="qwen-ui.js"></script></html>

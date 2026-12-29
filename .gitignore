@@ -1,0 +1,7 @@
+build/
+*.exe
+*.asar
+*.bak
+*.bin
+.env
+node_modules/
